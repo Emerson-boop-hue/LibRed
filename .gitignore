@@ -31,3 +31,8 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Ruta de clave ###
+src/main/resources/application.properties
+
+logs/
