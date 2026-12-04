@@ -31,6 +31,10 @@ public class AuthController {
  * @param request
  * @return
  */
+    @GetMapping("/")
+    public String inicio() {
+    return "redirect:/login";
+    }
     @GetMapping("/login")
     public String mostrarLoginLector(Model model, HttpServletRequest request) {
         model.addAttribute("isAdmin", false);
